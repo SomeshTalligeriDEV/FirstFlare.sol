@@ -273,14 +273,8 @@ Now that your contract is deployed, you can:
 
 This project is licensed under the MIT License - feel free to use it for learning and development!
 
-## Questions?
 
-If you have any questions about this project or Flare development:
-- Visit the **Flare Discord**: [https://discord.gg/flare](https://discord.gg/flare)
-- Check out the **Flare Forum**: [https://forum.flare.network/](https://forum.flare.network/)
-
----
 
 **Happy Building on Flare!**
 
-Made with care for the Flare Bootcamp
+Made  for the Flare Bootcamp
